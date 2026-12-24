@@ -23,7 +23,7 @@ description: "What it does. Use when ..."
 
 ## An agent
 
-`agents/<name>.toml` with `name`, `description`, `model_reasoning_effort` and `developer_instructions`. Say what it looks for, what it must not do, and what it returns.
+`agents/<name>.toml` with `name`, `description`, `model_reasoning_effort` and `developer_instructions`. The instructions have these parts: Look first, Work, The mistake you exist to catch, Return, Pass on, Limits.
 
 ## A hook
 

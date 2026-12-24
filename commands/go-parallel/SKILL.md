@@ -9,6 +9,8 @@ The text after the command is the task. If there is none, use the current branch
 
 Split it so that no two agents edit the same file. Give each a full brief and a check. Integrate one at a time and test together.
 
+For more than three parts, let `work-orchestrator` divide and join the work.
+
 If custom agents are not available, do their part yourself.
 
 **Done when:** Everything integrated and tested as a whole.

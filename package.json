@@ -1,6 +1,6 @@
 {
   "name": "workbench-for-codex",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "private": true,
   "description": "45 agents, 110 skills, 35 commands and 6 hooks for OpenAI Codex",
   "type": "module",

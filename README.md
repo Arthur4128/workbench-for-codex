@@ -68,7 +68,7 @@ workbench-for-codex/
 
 | | What it is | How it starts |
 |---|---|---|
-| 🧑‍🔧 **Agent** | A specialist that works apart and reports back. **25 are advanced** | "Ask the skeptic agent..." |
+| 🧑‍🔧 **Agent** | A specialist that works apart. It knows where to look first, which mistake to catch, what to return and who comes next. **25 are advanced** | "Ask the skeptic agent..." |
 | 📚 **Skill** | How to do one kind of work: steps, the usual trap, what to hand over. **30 are advanced, with example code** | Codex chooses it, or you type `$name` |
 | ⌨️ **Command** | A complete job that joins skills and agents | You type `$go-fix` |
 | 🪝 **Hook** | A check that runs by itself | After you approve it |

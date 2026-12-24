@@ -7,7 +7,7 @@ description: "Prepare finished work to be merged. Use only when the user calls g
 
 The text after the command is the task. If there is none, use the current branch and conversation.
 
-Run all project checks. Read the full diff. Prepare commits with `write-commits` and the text with `open-pull-request`. Ask before pushing if the request did not include it.
+Run all project checks. Let `completion-auditor` compare the request with the result. Read the full diff. Prepare commits with `write-commits` and the text with `open-pull-request`. Ask before pushing if the request did not include it.
 
 If custom agents are not available, do their part yourself.
 

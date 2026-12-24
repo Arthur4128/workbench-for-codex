@@ -64,7 +64,7 @@
 | [`tail-latency-engineer`](agents/tail-latency-engineer.toml) | Reduces p99 and saturation problems | yes |
 | [`type-system-expert`](agents/type-system-expert.toml) | Designs types that prevent errors without making code unreadable | yes |
 | [`runtime-memory-expert`](agents/runtime-memory-expert.toml) | Solves leaks, garbage collection pauses, crashes and out-of-memory failures | yes |
-| [`cryptography-reviewer`](agents/cryptography-reviewer.toml) | Reviews how code uses cryptography, keys, tokens and signatures | no |
+| [`work-orchestrator`](agents/work-orchestrator.toml) | Divides a large task among agents and joins the results without conflicts | yes |
 | [`kubernetes-reliability-engineer`](agents/kubernetes-reliability-engineer.toml) | Diagnoses and designs reliable Kubernetes workloads | yes |
 | [`data-pipeline-engineer`](agents/data-pipeline-engineer.toml) | Builds batch and streaming pipelines that can be repeated and audited | yes |
 | [`llm-evaluation-scientist`](agents/llm-evaluation-scientist.toml) | Designs trustworthy evaluations of models, prompts and agents | yes |
@@ -138,7 +138,7 @@
 | [`architect`](agents/architect.toml) | Compares system designs and their trade-offs | no |
 | [`refactorer`](agents/refactorer.toml) | Improves structure while keeping behaviour | yes |
 | [`code-reviewer`](agents/code-reviewer.toml) | Reviews changes for real defects | no |
-| [`flaky-hunter`](agents/flaky-hunter.toml) | Finds why a test fails at random | yes |
+| [`completion-auditor`](agents/completion-auditor.toml) | Checks that everything requested was really delivered | no |
 | [`debugger`](agents/debugger.toml) | Finds root causes by experiment | yes |
 | [`incident-helper`](agents/incident-helper.toml) | Helps to investigate a live problem without touching production | no |
 | [`security-reviewer`](agents/security-reviewer.toml) | Looks for exploitable weaknesses in code the user owns | no |
