@@ -1,0 +1,6 @@
+interface:
+  display_name: "go-onboard"
+  short_description: "Get to know this repository."
+
+policy:
+  allow_implicit_invocation: false

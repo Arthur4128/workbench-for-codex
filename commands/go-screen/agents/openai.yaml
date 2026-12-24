@@ -1,0 +1,6 @@
+interface:
+  display_name: "go-screen"
+  short_description: "Build or improve a screen."
+
+policy:
+  allow_implicit_invocation: false

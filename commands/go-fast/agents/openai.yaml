@@ -1,0 +1,6 @@
+interface:
+  display_name: "go-fast"
+  short_description: "Make a slow operation faster."
+
+policy:
+  allow_implicit_invocation: false

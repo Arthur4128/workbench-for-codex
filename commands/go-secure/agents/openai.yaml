@@ -1,0 +1,6 @@
+interface:
+  display_name: "go-secure"
+  short_description: "Do a security check of the project."
+
+policy:
+  allow_implicit_invocation: false

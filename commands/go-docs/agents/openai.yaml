@@ -1,0 +1,6 @@
+interface:
+  display_name: "go-docs"
+  short_description: "Bring documentation up to date."
+
+policy:
+  allow_implicit_invocation: false

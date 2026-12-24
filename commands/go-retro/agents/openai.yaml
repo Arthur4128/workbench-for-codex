@@ -1,0 +1,6 @@
+interface:
+  display_name: "go-retro"
+  short_description: "Learn from the work just done."
+
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,6 @@
+interface:
+  display_name: "go-continue"
+  short_description: "Pick up unfinished work."
+
+policy:
+  allow_implicit_invocation: false

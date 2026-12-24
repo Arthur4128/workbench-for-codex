@@ -1,0 +1,19 @@
+{
+  "name": "workbench-for-codex",
+  "version": "0.2.0",
+  "private": true,
+  "description": "45 agents, 110 skills, 35 commands and 6 hooks for OpenAI Codex",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test \"tests/*.test.mjs\""
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.6.4"
+  },
+  "author": "Arthur4128",
+  "repository": "github:Arthur4128/workbench-for-codex"
+}

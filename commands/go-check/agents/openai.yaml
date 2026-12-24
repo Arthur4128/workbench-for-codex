@@ -1,0 +1,6 @@
+interface:
+  display_name: "go-check"
+  short_description: "Run all checks and summarise."
+
+policy:
+  allow_implicit_invocation: false

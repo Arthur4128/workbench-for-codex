@@ -1,0 +1,6 @@
+interface:
+  display_name: "go-explain"
+  short_description: "Explain a file, function or flow."
+
+policy:
+  allow_implicit_invocation: false

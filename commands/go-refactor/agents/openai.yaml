@@ -1,0 +1,6 @@
+interface:
+  display_name: "go-refactor"
+  short_description: "Improve the structure of an area."
+
+policy:
+  allow_implicit_invocation: false

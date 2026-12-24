@@ -1,0 +1,6 @@
+interface:
+  display_name: "go-ship"
+  short_description: "Prepare finished work to be merged."
+
+policy:
+  allow_implicit_invocation: false

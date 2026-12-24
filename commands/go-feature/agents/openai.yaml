@@ -1,0 +1,6 @@
+interface:
+  display_name: "go-feature"
+  short_description: "Take a feature from request to reviewed code."
+
+policy:
+  allow_implicit_invocation: false

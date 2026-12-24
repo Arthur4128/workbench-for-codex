@@ -1,0 +1,6 @@
+interface:
+  display_name: "go-api"
+  short_description: "Design and build an endpoint."
+
+policy:
+  allow_implicit_invocation: false

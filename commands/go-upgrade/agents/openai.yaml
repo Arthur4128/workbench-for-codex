@@ -1,0 +1,6 @@
+interface:
+  display_name: "go-upgrade"
+  short_description: "Upgrade a dependency or framework."
+
+policy:
+  allow_implicit_invocation: false

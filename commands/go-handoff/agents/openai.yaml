@@ -1,0 +1,6 @@
+interface:
+  display_name: "go-handoff"
+  short_description: "Leave the work ready for someone else."
+
+policy:
+  allow_implicit_invocation: false

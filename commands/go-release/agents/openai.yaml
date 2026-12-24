@@ -1,0 +1,6 @@
+interface:
+  display_name: "go-release"
+  short_description: "Prepare a release."
+
+policy:
+  allow_implicit_invocation: false

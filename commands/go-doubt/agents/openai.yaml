@@ -1,0 +1,6 @@
+interface:
+  display_name: "go-doubt"
+  short_description: "Challenge the last conclusion."
+
+policy:
+  allow_implicit_invocation: false

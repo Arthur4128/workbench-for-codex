@@ -1,0 +1,6 @@
+interface:
+  display_name: "go-green"
+  short_description: "Make a failing build or CI pass."
+
+policy:
+  allow_implicit_invocation: false
