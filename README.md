@@ -16,6 +16,8 @@
 
 Codex already writes code. This gives it working habits: agree on the scope, prove the cause, test the change, doubt the result, and stop before doing damage.
 
+**Only want one thing?** Take a single folder, such as [`skills/test-the-tests`](skills/test-the-tests), and copy it to `~/.agents/skills`. No installer needed.
+
 [Install](#-install) · [Start using](#-start-using) · [What's inside](#-whats-inside) · [Catalogue](CATALOGUE.md) · [Troubleshooting](TROUBLESHOOTING.md)
 
 ## 🚀 Install
@@ -133,6 +135,8 @@ npm test
 ## 🤝 Contributing
 
 Ideas, corrections and reports of failure are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md).
+
+The most useful thing you can send is a real session: what you asked, what Codex did, and what went wrong. If the workbench saved you time, a star helps other people find it.
 
 ## 📄 License
 
