@@ -6,6 +6,8 @@
 
 O Codex já escreve código. Este pacote dá a ele bons hábitos de trabalho: combinar o que fazer, provar a causa, testar a mudança, duvidar do resultado e parar antes de causar estrago.
 
+**Quer só uma parte?** Copie uma única pasta, como [`skills/test-the-tests`](../../skills/test-the-tests), para `~/.agents/skills`. Não precisa do instalador.
+
 > As instruções dentro das skills estão em inglês. Você pode conversar com o Codex em português.
 
 ## 🚀 Instalar
